@@ -2,19 +2,19 @@
 
 ## cuátro tópicos
 
-	+ máquinas pensantes
-	+ algorítmo
-	+ sistemas complejos
-		
-		> Haken, H. (1986). Fórmulas del éxito en la naturaleza: sinergética, la doctrina de la acción de conjunto (No. Sirsi) i9788434584037).
++ máquinas pensantes
++ algorítmo
++ sistemas complejos
+	
+	> Haken, H. (1986). Fórmulas del éxito en la naturaleza: sinergética, la doctrina de la acción de conjunto (No. Sirsi) i9788434584037).
 
-		la ley del menor esfuerzo
-		entropia
-		boltzman y los procesos irreversibles
+	la ley del menor esfuerzo
+	entropia
+	boltzman y los procesos irreversibles
 
 
 
-	+ expresiones artísiticas vinculadas a estos temas
++ expresiones artísiticas vinculadas a estos temas
 
 
 el ser humano busca patrones. 
