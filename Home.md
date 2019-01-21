@@ -2,7 +2,7 @@
 
 [[Sistemas Complejos|sistemasComplejos]]  
 [[Entropia|entropia]]  
-[[Cibernética]cibernetica]
+[[Cibernética|cibernetica]]
 [[Computadores|computadores]]
 [[Internet|internet]]
 
